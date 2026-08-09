@@ -4,7 +4,7 @@ aiofiles==24.1.0
     # via quart
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.13.3
+aiohttp==3.14.3
     # via
     #   -r requirements.in
     #   microsoft-kiota-authentication-azure
@@ -104,11 +104,11 @@ h11==0.16.0
     #   hypercorn
     #   uvicorn
     #   wsproto
-h2==4.3.0
+h2==4.4.1
     # via
     #   httpx
     #   hypercorn
-hpack==4.1.0
+hpack==4.2.0
     # via h2
 httpcore==1.0.9
     # via httpx
@@ -121,7 +121,7 @@ hypercorn==0.18.0
     # via quart
 hyperframe==6.1.0
     # via h2
-idna==3.10
+idna==3.15
     # via
     #   anyio
     #   httpx
@@ -157,7 +157,7 @@ markupsafe==3.0.3
     #   werkzeug
 mdurl==0.1.2
     # via markdown-it-py
-microsoft-kiota-abstractions==1.9.3
+microsoft-kiota-abstractions==1.9.10
     # via
     #   microsoft-kiota-authentication-azure
     #   microsoft-kiota-http
@@ -168,7 +168,7 @@ microsoft-kiota-abstractions==1.9.3
     #   msgraph-core
 microsoft-kiota-authentication-azure==1.9.3
     # via msgraph-core
-microsoft-kiota-http==1.9.3
+microsoft-kiota-http==1.9.9
     # via msgraph-core
 microsoft-kiota-serialization-form==1.9.3
     # via msgraph-sdk
@@ -311,7 +311,7 @@ packaging==24.1
     # via
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-flask
-pillow==12.1.1
+pillow==12.3.0
     # via -r requirements.in
 priority==2.0.0
     # via hypercorn
@@ -329,15 +329,15 @@ pydantic-core==2.41.5
     # via pydantic
 pygments==2.19.2
     # via rich
-pyjwt[crypto]==2.11.0
+pyjwt[crypto]==2.13.0
     # via
     #   -r requirements.in
     #   msal
 pymupdf==1.26.0
     # via -r requirements.in
-pypdf==6.8.0
+pypdf==6.15.0
     # via -r requirements.in
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via -r requirements.in
 quart==0.20.0
     # via
@@ -347,7 +347,7 @@ quart-cors==0.7.0
     # via -r requirements.in
 regex==2025.7.34
     # via tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   azure-core
     #   msal
@@ -362,7 +362,7 @@ sniffio==1.3.1
     # via
     #   anyio
     #   openai
-soupsieve==2.7
+soupsieve==2.8.4
     # via beautifulsoup4
 std-uritemplate==2.0.8
     # via microsoft-kiota-abstractions
@@ -398,7 +398,7 @@ typing-extensions==4.15.0
     #   typing-inspection
 typing-inspection==0.4.2
     # via pydantic
-urllib3==2.6.3
+urllib3==2.7.0
     # via requests
 uvicorn==0.30.6
     # via -r requirements.in
